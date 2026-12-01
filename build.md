@@ -6,8 +6,8 @@ Install [ReVanced GmsCore](https://github.com/ReVanced/GmsCore/releases/latest) 
 Patches: heval99/Heval-Morphe-Patches/patches-3.2.0.mpp  
 [Changelog](https://github.com/heval99/Heval-Morphe-Patches/releases/tag/v3.2.0)
 
-CLI: MorpheApp/morphe-cli/morphe-desktop-2.4.0-all.jar    
+CLI: MorpheApp/morphe-cli/morphe-desktop-2.5.0-all.jar    
 
 Skipped:  
 Patches: mvaishak/letterboxd-morphe-patches/patches-3.1.1.mpp  
-Patches: MorpheApp/morphe-patches/patches-2.4.0.mpp                          
+Patches: MorpheApp/morphe-patches/patches-2.4.0.mpp                            
