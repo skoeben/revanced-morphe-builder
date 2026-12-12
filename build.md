@@ -16,4 +16,4 @@ Patches: MorpheApp/morphe-patches/patches-2.5.0.mpp
 Patches: mvaishak/letterboxd-morphe-patches/patches-3.1.1.mpp  
 [Changelog](https://github.com/mvaishak/letterboxd-morphe-patches/releases/tag/v3.1.1)
 
-CLI: MorpheApp/morphe-cli/morphe-desktop-2.6.3-all.jar    
+CLI: MorpheApp/morphe-cli/morphe-desktop-2.7.0-all.jar    
