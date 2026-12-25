@@ -9,8 +9,8 @@ Install [ReVanced GmsCore](https://github.com/ReVanced/GmsCore/releases/latest) 
 Patches: heval99/Heval-Morphe-Patches/patches-3.6.0.mpp  
 [Changelog](https://github.com/heval99/Heval-Morphe-Patches/releases/tag/v3.6.0)
 
-Patches: MorpheApp/morphe-patches/patches-2.7.0.mpp  
-[Changelog](https://github.com/MorpheApp/morphe-patches/releases/tag/v2.7.0)
+Patches: MorpheApp/morphe-patches/patches-2.8.0.mpp  
+[Changelog](https://github.com/MorpheApp/morphe-patches/releases/tag/v2.8.0)
 
 Patches: mvaishak/letterboxd-morphe-patches/patches-3.2.0.mpp  
 [Changelog](https://github.com/mvaishak/letterboxd-morphe-patches/releases/tag/v3.2.0)
